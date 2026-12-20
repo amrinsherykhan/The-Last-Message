@@ -1,0 +1,809 @@
+fileFormatVersion: 2
+guid: c962cee94a4838d4a94682a158cff475
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6043470271970015964
+    second: Ornate Golden Login Button_0
+  - first:
+      213: -3842376096416909938
+    second: Ornate Golden Login Button_1
+  - first:
+      213: 319315965403628409
+    second: Ornate Golden Login Button_2
+  - first:
+      213: 336919394331909197
+    second: Ornate Golden Login Button_3
+  - first:
+      213: -3158495563267730425
+    second: Ornate Golden Login Button_4
+  - first:
+      213: 201649179759700088
+    second: Ornate Golden Login Button_5
+  - first:
+      213: -4333535637266534249
+    second: Ornate Golden Login Button_6
+  - first:
+      213: 5362279941807667093
+    second: Ornate Golden Login Button_7
+  - first:
+      213: -455822813875230492
+    second: Ornate Golden Login Button_8
+  - first:
+      213: -8167342172798041067
+    second: Ornate Golden Login Button_9
+  - first:
+      213: 6220958050301611909
+    second: Ornate Golden Login Button_10
+  - first:
+      213: -8088893442000082720
+    second: Ornate Golden Login Button_11
+  - first:
+      213: 2401478922608066202
+    second: Ornate Golden Login Button_12
+  - first:
+      213: -4583320286910325386
+    second: Ornate Golden Login Button_13
+  - first:
+      213: 8824769236971510930
+    second: Ornate Golden Login Button_14
+  - first:
+      213: 5722160680497564095
+    second: Ornate Golden Login Button_15
+  - first:
+      213: 9216844843895383492
+    second: Ornate Golden Login Button_16
+  - first:
+      213: -8423172104456656886
+    second: Ornate Golden Login Button_17
+  - first:
+      213: -1044958731318087108
+    second: Ornate Golden Login Button_18
+  - first:
+      213: -8437325715598970322
+    second: Ornate Golden Login Button_19
+  - first:
+      213: -5808523405579712628
+    second: Ornate Golden Login Button_20
+  - first:
+      213: 2740324496327749563
+    second: Ornate Golden Login Button_21
+  - first:
+      213: 4418784527952455471
+    second: Ornate Golden Login Button_22
+  - first:
+      213: 5538576975089277013
+    second: Ornate Golden Login Button_23
+  - first:
+      213: 6866104507739447848
+    second: Ornate Golden Login Button_24
+  - first:
+      213: 3591399900453613834
+    second: Ornate Golden Login Button_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 2080
+        height: 709
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdaf7635138bed350800000000000000
+      internalID: 6043470271970015964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_1
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 713
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e853e9f4c432daac0800000000000000
+      internalID: -3842376096416909938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 710
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9738ef0cd207e6400800000000000000
+      internalID: 319315965403628409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_3
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 712
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cd711776afca400800000000000000
+      internalID: 336919394331909197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_4
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 713
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70497c60505ca24d0800000000000000
+      internalID: -3158495563267730425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_5
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 710
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87863d05cd66cc200800000000000000
+      internalID: 201649179759700088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_6
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 715
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7907b374c403cd3c0800000000000000
+      internalID: -4333535637266534249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_7
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 695
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597f5ad4235aa6a40800000000000000
+      internalID: 5362279941807667093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_8
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 698
+        width: 114
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8a27ad0979ca9f0800000000000000
+      internalID: -455822813875230492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_9
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 702
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5144e47f095c7ae80800000000000000
+      internalID: -8167342172798041067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_10
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 696
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f85def268455650800000000000000
+      internalID: 6220958050301611909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_11
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 680
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e82993754a7ebf80800000000000000
+      internalID: -8088893442000082720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_12
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 702
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e34a54b54c35120800000000000000
+      internalID: 2401478922608066202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_13
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 696
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d5ed68b76c460c0800000000000000
+      internalID: -4583320286910325386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_14
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 700
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c5b7a8dd0e77a70800000000000000
+      internalID: 8824769236971510930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_15
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 678
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9c3c452d2396f40800000000000000
+      internalID: 5722160680497564095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_16
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 680
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c566467d8fc8ef70800000000000000
+      internalID: 9216844843895383492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_17
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 682
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08a1ef4991ea1b80800000000000000
+      internalID: -8423172104456656886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_18
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 650
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32b7def19f8f71f0800000000000000
+      internalID: -1044958731318087108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_19
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 654
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22747be6f898ea80800000000000000
+      internalID: -8437325715598970322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_20
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 461
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8701ecccbaf36fa0800000000000000
+      internalID: -5808523405579712628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_21
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 52
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfaaec4c96970620800000000000000
+      internalID: 2740324496327749563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_22
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 23
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27299fcd1da25d30800000000000000
+      internalID: 4418784527952455471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_23
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 39
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5589a590a6afcdc40800000000000000
+      internalID: 5538576975089277013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_24
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 35
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822a48eebad494f50800000000000000
+      internalID: 6866104507739447848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Login Button_25
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 37
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0139e07e2737d130800000000000000
+      internalID: 3591399900453613834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ornate Golden Login Button_0: 6043470271970015964
+      Ornate Golden Login Button_1: -3842376096416909938
+      Ornate Golden Login Button_10: 6220958050301611909
+      Ornate Golden Login Button_11: -8088893442000082720
+      Ornate Golden Login Button_12: 2401478922608066202
+      Ornate Golden Login Button_13: -4583320286910325386
+      Ornate Golden Login Button_14: 8824769236971510930
+      Ornate Golden Login Button_15: 5722160680497564095
+      Ornate Golden Login Button_16: 9216844843895383492
+      Ornate Golden Login Button_17: -8423172104456656886
+      Ornate Golden Login Button_18: -1044958731318087108
+      Ornate Golden Login Button_19: -8437325715598970322
+      Ornate Golden Login Button_2: 319315965403628409
+      Ornate Golden Login Button_20: -5808523405579712628
+      Ornate Golden Login Button_21: 2740324496327749563
+      Ornate Golden Login Button_22: 4418784527952455471
+      Ornate Golden Login Button_23: 5538576975089277013
+      Ornate Golden Login Button_24: 6866104507739447848
+      Ornate Golden Login Button_25: 3591399900453613834
+      Ornate Golden Login Button_3: 336919394331909197
+      Ornate Golden Login Button_4: -3158495563267730425
+      Ornate Golden Login Button_5: 201649179759700088
+      Ornate Golden Login Button_6: -4333535637266534249
+      Ornate Golden Login Button_7: 5362279941807667093
+      Ornate Golden Login Button_8: -455822813875230492
+      Ornate Golden Login Button_9: -8167342172798041067
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -1,0 +1,1628 @@
+fileFormatVersion: 2
+guid: c5e5432bcb7c6d945898b3a93a215773
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8849054223910098521
+    second: alexhall_0
+  - first:
+      213: -6765170816980238907
+    second: alexhall_1
+  - first:
+      213: -4659127687993482662
+    second: alexhall_2
+  - first:
+      213: -7141507422151543986
+    second: alexhall_3
+  - first:
+      213: -8288348385629114242
+    second: alexhall_4
+  - first:
+      213: -4745255969676067180
+    second: alexhall_5
+  - first:
+      213: -320143801651620107
+    second: alexhall_6
+  - first:
+      213: -504266477434124493
+    second: alexhall_7
+  - first:
+      213: -8565955544931476220
+    second: alexhall_8
+  - first:
+      213: -7643973796740186683
+    second: alexhall_9
+  - first:
+      213: 4328421183326192641
+    second: alexhall_10
+  - first:
+      213: 6576209124265968676
+    second: alexhall_11
+  - first:
+      213: 765257989470475283
+    second: alexhall_12
+  - first:
+      213: -5562918704521623012
+    second: alexhall_13
+  - first:
+      213: -2042199503716821534
+    second: alexhall_14
+  - first:
+      213: -2330685275019336850
+    second: alexhall_15
+  - first:
+      213: 4858784147134965200
+    second: alexhall_16
+  - first:
+      213: 2337967972032322426
+    second: alexhall_17
+  - first:
+      213: -3663415568824037122
+    second: alexhall_18
+  - first:
+      213: -7522161056180233267
+    second: alexhall_19
+  - first:
+      213: -6234313607962616799
+    second: alexhall_20
+  - first:
+      213: 4365793214071584542
+    second: alexhall_21
+  - first:
+      213: 6789703092935878067
+    second: alexhall_22
+  - first:
+      213: -6207280048062355661
+    second: alexhall_23
+  - first:
+      213: 605630925566090367
+    second: alexhall_24
+  - first:
+      213: 6747195690269869137
+    second: alexhall_25
+  - first:
+      213: 2875917608932375286
+    second: alexhall_26
+  - first:
+      213: -343595993277037989
+    second: alexhall_27
+  - first:
+      213: -8416165059705680215
+    second: alexhall_28
+  - first:
+      213: 6900090492198418251
+    second: alexhall_29
+  - first:
+      213: 5314628928342016244
+    second: alexhall_30
+  - first:
+      213: -3392581323969668390
+    second: alexhall_31
+  - first:
+      213: -9055685303051613211
+    second: alexhall_32
+  - first:
+      213: 5474319729962357207
+    second: alexhall_33
+  - first:
+      213: -7751158671554361472
+    second: alexhall_34
+  - first:
+      213: 1772717702378435994
+    second: alexhall_35
+  - first:
+      213: 3469978745782859253
+    second: alexhall_36
+  - first:
+      213: -5220467358822240188
+    second: alexhall_37
+  - first:
+      213: 1693918620371184359
+    second: alexhall_38
+  - first:
+      213: -2002342341304862183
+    second: alexhall_39
+  - first:
+      213: -5331660966395722643
+    second: alexhall_40
+  - first:
+      213: -627466005928643984
+    second: alexhall_41
+  - first:
+      213: -6024301971840363470
+    second: alexhall_42
+  - first:
+      213: 1441554394825099185
+    second: alexhall_43
+  - first:
+      213: -3736927524356077854
+    second: alexhall_44
+  - first:
+      213: -4693510470052541351
+    second: alexhall_45
+  - first:
+      213: 5812003746449457311
+    second: alexhall_46
+  - first:
+      213: 5271590773720039953
+    second: alexhall_47
+  - first:
+      213: -3507064426533397958
+    second: alexhall_48
+  - first:
+      213: 2414218904108596918
+    second: alexhall_49
+  - first:
+      213: -4971738250733632106
+    second: alexhall_50
+  - first:
+      213: 3085602736255853559
+    second: alexhall_51
+  - first:
+      213: 922397298698312201
+    second: alexhall_52
+  - first:
+      213: -7836139308643239960
+    second: alexhall_53
+  - first:
+      213: 6824738197166108916
+    second: alexhall_54
+  - first:
+      213: 4974512485940452241
+    second: alexhall_55
+  - first:
+      213: -2843363631594414027
+    second: alexhall_56
+  - first:
+      213: -6389870379637629590
+    second: alexhall_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: alexhall_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 962
+        height: 1535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956d45eaee72eca70800000000000000
+      internalID: 8849054223910098521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_1
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1491
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdbd014cf84d12a0800000000000000
+      internalID: -6765170816980238907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_2
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1443
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5226f98d04775fb0800000000000000
+      internalID: -4659127687993482662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_3
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1461
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4377dd36d444ec90800000000000000
+      internalID: -7141507422151543986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_4
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1461
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70f4eb8e0fd9fc80800000000000000
+      internalID: -8288348385629114242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_5
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1421
+        width: 103
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ef72746d6752eb0800000000000000
+      internalID: -4745255969676067180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_6
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 1411
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6138998ee9e8bf0800000000000000
+      internalID: -320143801651620107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_7
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1267
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337c66c7f4c7009f0800000000000000
+      internalID: -504266477434124493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_8
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 1364
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d5296f0dc9f1980800000000000000
+      internalID: -8565955544931476220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_9
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1245
+        width: 129
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd38e4d4562be590800000000000000
+      internalID: -7643973796740186683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_10
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1148
+        width: 35
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1040f6e1224a11c30800000000000000
+      internalID: 4328421183326192641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_11
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1152
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4244e843b53634b50800000000000000
+      internalID: 6576209124265968676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_12
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1146
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314daef361ebe9a00800000000000000
+      internalID: 765257989470475283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_13
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 1120
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1acc9e69ea8cc2b0800000000000000
+      internalID: -5562918704521623012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_14
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1114
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5da741f56a8a3e0800000000000000
+      internalID: -2042199503716821534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_15
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1098
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e632d33471eb7afd0800000000000000
+      internalID: -2330685275019336850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_16
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1081
+        width: 25
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5674a507edd6340800000000000000
+      internalID: 4858784147134965200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_17
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1079
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b1a35cb71227020800000000000000
+      internalID: 2337967972032322426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_18
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1079
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef09b9323fee82dc0800000000000000
+      internalID: -3663415568824037122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_19
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1073
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb991f9f5aeb9790800000000000000
+      internalID: -7522161056180233267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_20
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1059
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c110bedc44b79a0800000000000000
+      internalID: -6234313607962616799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_21
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 1080
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e173c871cc9669c30800000000000000
+      internalID: 4365793214071584542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_22
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1081
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b560d85dfed93e50800000000000000
+      internalID: 6789703092935878067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_23
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1065
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337afd11faf4bd9a0800000000000000
+      internalID: -6207280048062355661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_24
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1057
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c9b573e12a76800800000000000000
+      internalID: 605630925566090367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1033
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154059c6bbad2ad50800000000000000
+      internalID: 6747195690269869137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_26
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1055
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa74bbf3df49e720800000000000000
+      internalID: 2875917608932375286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_27
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1055
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52897ab34d4b3bf0800000000000000
+      internalID: -343595993277037989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_28
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1050
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae403d0876c33b80800000000000000
+      internalID: -8416165059705680215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_29
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1041
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4779819ebb02cf50800000000000000
+      internalID: 6900090492198418251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_30
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1049
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f047da2ada51c940800000000000000
+      internalID: 5314628928342016244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_31
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1025
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adad921b2412be0d0800000000000000
+      internalID: -3392581323969668390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_32
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 863
+        width: 153
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb02e9223eb35280800000000000000
+      internalID: -9055685303051613211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_33
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1018
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1915b4ac0b8fb40800000000000000
+      internalID: 5474319729962357207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_34
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 991
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0874050714a5e6490800000000000000
+      internalID: -7751158671554361472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_35
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 993
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a953059ab55f99810800000000000000
+      internalID: 1772717702378435994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 841
+        width: 19
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5fa88d847d72030800000000000000
+      internalID: 3469978745782859253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_37
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 890
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440f0eba89c2d87b0800000000000000
+      internalID: -5220467358822240188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_38
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 904
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eae4ada202028710800000000000000
+      internalID: 1693918620371184359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_39
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 928
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91abccbdf304634e0800000000000000
+      internalID: -2002342341304862183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_40
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 898
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64ca2379922206b0800000000000000
+      internalID: -5331660966395722643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_41
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 809
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0727df7fdfaca47f0800000000000000
+      internalID: -627466005928643984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_42
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 791
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23415c45641656ca0800000000000000
+      internalID: -6024301971840363470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 710
+        width: 6
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b704fb951e610410800000000000000
+      internalID: 1441554394825099185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_44
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 688
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e640673734c32cc0800000000000000
+      internalID: -3736927524356077854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_45
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 603
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c01f2481d4ddeb0800000000000000
+      internalID: -4693510470052541351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_46
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 597
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f900c543d9268a050800000000000000
+      internalID: 5812003746449457311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_47
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 566
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1124fcce0e3782940800000000000000
+      internalID: 5271590773720039953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_48
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 502
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a511c3c77645fc0800000000000000
+      internalID: -3507064426533397958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_49
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 481
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6befc6d5d47018120800000000000000
+      internalID: 2414218904108596918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_50
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 443
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695ccc00766d00bb0800000000000000
+      internalID: -4971738250733632106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_51
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 241
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3e084275342da20800000000000000
+      internalID: 3085602736255853559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_52
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 203
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a51b2c4730dcc00800000000000000
+      internalID: 922397298698312201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_53
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 163
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e738d101d0704390800000000000000
+      internalID: -7836139308643239960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_54
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 110
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f030273b3756be50800000000000000
+      internalID: 6824738197166108916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_55
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bd937ffb4090540800000000000000
+      internalID: 4974512485940452241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_56
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 93
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530ec8387d75a88d0800000000000000
+      internalID: -2843363631594414027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: alexhall_57
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 23
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d98e4aebe9257a0800000000000000
+      internalID: -6389870379637629590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      alexhall_0: 8849054223910098521
+      alexhall_1: -6765170816980238907
+      alexhall_10: 4328421183326192641
+      alexhall_11: 6576209124265968676
+      alexhall_12: 765257989470475283
+      alexhall_13: -5562918704521623012
+      alexhall_14: -2042199503716821534
+      alexhall_15: -2330685275019336850
+      alexhall_16: 4858784147134965200
+      alexhall_17: 2337967972032322426
+      alexhall_18: -3663415568824037122
+      alexhall_19: -7522161056180233267
+      alexhall_2: -4659127687993482662
+      alexhall_20: -6234313607962616799
+      alexhall_21: 4365793214071584542
+      alexhall_22: 6789703092935878067
+      alexhall_23: -6207280048062355661
+      alexhall_24: 605630925566090367
+      alexhall_25: 6747195690269869137
+      alexhall_26: 2875917608932375286
+      alexhall_27: -343595993277037989
+      alexhall_28: -8416165059705680215
+      alexhall_29: 6900090492198418251
+      alexhall_3: -7141507422151543986
+      alexhall_30: 5314628928342016244
+      alexhall_31: -3392581323969668390
+      alexhall_32: -9055685303051613211
+      alexhall_33: 5474319729962357207
+      alexhall_34: -7751158671554361472
+      alexhall_35: 1772717702378435994
+      alexhall_36: 3469978745782859253
+      alexhall_37: -5220467358822240188
+      alexhall_38: 1693918620371184359
+      alexhall_39: -2002342341304862183
+      alexhall_4: -8288348385629114242
+      alexhall_40: -5331660966395722643
+      alexhall_41: -627466005928643984
+      alexhall_42: -6024301971840363470
+      alexhall_43: 1441554394825099185
+      alexhall_44: -3736927524356077854
+      alexhall_45: -4693510470052541351
+      alexhall_46: 5812003746449457311
+      alexhall_47: 5271590773720039953
+      alexhall_48: -3507064426533397958
+      alexhall_49: 2414218904108596918
+      alexhall_5: -4745255969676067180
+      alexhall_50: -4971738250733632106
+      alexhall_51: 3085602736255853559
+      alexhall_52: 922397298698312201
+      alexhall_53: -7836139308643239960
+      alexhall_54: 6824738197166108916
+      alexhall_55: 4974512485940452241
+      alexhall_56: -2843363631594414027
+      alexhall_57: -6389870379637629590
+      alexhall_6: -320143801651620107
+      alexhall_7: -504266477434124493
+      alexhall_8: -8565955544931476220
+      alexhall_9: -7643973796740186683
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125364847829",
+    "project_id": "the-last-message-2bef1",
+    "storage_bucket": "the-last-message-2bef1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125364847829:android:a76e8081b1bf1a0f6c0e5c",
+        "android_client_info": {
+          "package_name": "com.mystudio.thelastmessage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo2pLvnMdCvoNXbwmqVNE7sEV26eS_mGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

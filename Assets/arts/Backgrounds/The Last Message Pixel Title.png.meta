@@ -1,0 +1,1121 @@
+fileFormatVersion: 2
+guid: 698d1a69c7e3fee4ea0246a45fc7bfa1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1714617920203622235
+    second: The Last Message Pixel Title_0
+  - first:
+      213: -6565524487934605147
+    second: The Last Message Pixel Title_1
+  - first:
+      213: 6168140240800868718
+    second: The Last Message Pixel Title_2
+  - first:
+      213: 7755637522573207022
+    second: The Last Message Pixel Title_3
+  - first:
+      213: 6373408450157126309
+    second: The Last Message Pixel Title_4
+  - first:
+      213: 1046720269129143602
+    second: The Last Message Pixel Title_5
+  - first:
+      213: -2529319892140019323
+    second: The Last Message Pixel Title_6
+  - first:
+      213: -9173917331562926460
+    second: The Last Message Pixel Title_7
+  - first:
+      213: 3617002084941355410
+    second: The Last Message Pixel Title_8
+  - first:
+      213: 5028988142343971701
+    second: The Last Message Pixel Title_9
+  - first:
+      213: 6248131031666147165
+    second: The Last Message Pixel Title_10
+  - first:
+      213: -5675221171631546370
+    second: The Last Message Pixel Title_11
+  - first:
+      213: 7414383676194687394
+    second: The Last Message Pixel Title_12
+  - first:
+      213: -5328509900254640934
+    second: The Last Message Pixel Title_13
+  - first:
+      213: 1479764431306167372
+    second: The Last Message Pixel Title_14
+  - first:
+      213: 1607089182144749415
+    second: The Last Message Pixel Title_15
+  - first:
+      213: -4407601226124750957
+    second: The Last Message Pixel Title_16
+  - first:
+      213: 5703035241710919406
+    second: The Last Message Pixel Title_17
+  - first:
+      213: -4451732520518781045
+    second: The Last Message Pixel Title_18
+  - first:
+      213: -5195408401955404256
+    second: The Last Message Pixel Title_19
+  - first:
+      213: -2444291835541744068
+    second: The Last Message Pixel Title_20
+  - first:
+      213: 3377194240066563301
+    second: The Last Message Pixel Title_21
+  - first:
+      213: -5493386908775134397
+    second: The Last Message Pixel Title_22
+  - first:
+      213: -2645945263743648573
+    second: The Last Message Pixel Title_23
+  - first:
+      213: 6724302384585346595
+    second: The Last Message Pixel Title_24
+  - first:
+      213: 8875327860674330254
+    second: The Last Message Pixel Title_25
+  - first:
+      213: -5202829541745602954
+    second: The Last Message Pixel Title_26
+  - first:
+      213: -5563312742296109468
+    second: The Last Message Pixel Title_27
+  - first:
+      213: 7134168678669370694
+    second: The Last Message Pixel Title_28
+  - first:
+      213: 778985846414608415
+    second: The Last Message Pixel Title_29
+  - first:
+      213: 8303189527238514226
+    second: The Last Message Pixel Title_30
+  - first:
+      213: 3337075880669352060
+    second: The Last Message Pixel Title_31
+  - first:
+      213: -6591303591056612622
+    second: The Last Message Pixel Title_32
+  - first:
+      213: -4584778960252246963
+    second: The Last Message Pixel Title_33
+  - first:
+      213: -6888180165513885021
+    second: The Last Message Pixel Title_34
+  - first:
+      213: -6383021153759901394
+    second: The Last Message Pixel Title_35
+  - first:
+      213: -7644573150309128548
+    second: The Last Message Pixel Title_36
+  - first:
+      213: -4666759725919399748
+    second: The Last Message Pixel Title_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1827
+        height: 835
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a87eb406147438e0800000000000000
+      internalID: -1714617920203622235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_1
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 381
+        width: 16
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8878c834292e4a0800000000000000
+      internalID: -6565524487934605147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e696ab96ed2a99550800000000000000
+      internalID: 6168140240800868718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_3
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 29
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5aaa35c3f81ab60800000000000000
+      internalID: 7755637522573207022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_4
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 47
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2a618b735e27850800000000000000
+      internalID: 6373408450157126309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_5
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 31
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235d4acf982b68e00800000000000000
+      internalID: 1046720269129143602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_6
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 37
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5813aa185fc06ecd0800000000000000
+      internalID: -2529319892140019323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_7
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 31
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e646ddac2bfa080800000000000000
+      internalID: -9173917331562926460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_8
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 38
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299d6c88b3c223230800000000000000
+      internalID: 3617002084941355410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_9
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 45
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573601c121e8ac540800000000000000
+      internalID: 5028988142343971701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_10
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 29
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f3e8cb112d5b650800000000000000
+      internalID: 6248131031666147165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_11
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 43
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff102bb9609d31b0800000000000000
+      internalID: -5675221171631546370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_12
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 49
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a90a00abae25e660800000000000000
+      internalID: 7414383676194687394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_13
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 45
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad48b253a745d06b0800000000000000
+      internalID: -5328509900254640934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_14
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 31
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44134ff8ed298410800000000000000
+      internalID: 1479764431306167372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_15
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 31
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f5c10b8178d4610800000000000000
+      internalID: 1607089182144749415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_16
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 28
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f024d890e05d2c0800000000000000
+      internalID: -4407601226124750957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_17
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 33
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee96bb1650452f40800000000000000
+      internalID: 5703035241710919406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_18
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 29
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b877c6fdbd44832c0800000000000000
+      internalID: -4451732520518781045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_19
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 27
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0264e5ab59336e7b0800000000000000
+      internalID: -5195408401955404256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_20
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c369527a681241ed0800000000000000
+      internalID: -2444291835541744068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_21
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 33
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eca9a8a4443ede20800000000000000
+      internalID: 3377194240066563301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_22
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 33
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b4da036b193c3b0800000000000000
+      internalID: -5493386908775134397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_23
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 23
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccbe6b2dc6b74bd0800000000000000
+      internalID: -2645945263743648573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_24
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 29
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e85835465815d50800000000000000
+      internalID: 6724302384585346595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_25
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 28
+        width: 43
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8efe907aaf7b2b70800000000000000
+      internalID: 8875327860674330254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_26
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 33
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e4859f816dbc7b0800000000000000
+      internalID: -5202829541745602954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_27
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 33
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e390d59842bc2b0800000000000000
+      internalID: -5563312742296109468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_28
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 33
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6454ec36d98a10360800000000000000
+      internalID: 7134168678669370694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_29
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 31
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18899400838fca00800000000000000
+      internalID: 778985846414608415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_30
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 33
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2369bc102eada3370800000000000000
+      internalID: 8303189527238514226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_31
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 33
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7012d735dcaf4e20800000000000000
+      internalID: 3337075880669352060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_32
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 33
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f260506e4cf684a0800000000000000
+      internalID: -6591303591056612622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_33
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44ea7ca3d79f50c0800000000000000
+      internalID: -4584778960252246963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_34
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 25
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa47a572a44860a0800000000000000
+      internalID: -6888180165513885021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_35
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 33
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2946505414fa67a0800000000000000
+      internalID: -6383021153759901394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_36
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 31
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96e554f83509e590800000000000000
+      internalID: -7644573150309128548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Last Message Pixel Title_37
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 15
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0997c31c65c3fb0800000000000000
+      internalID: -4666759725919399748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      The Last Message Pixel Title_0: -1714617920203622235
+      The Last Message Pixel Title_1: -6565524487934605147
+      The Last Message Pixel Title_10: 6248131031666147165
+      The Last Message Pixel Title_11: -5675221171631546370
+      The Last Message Pixel Title_12: 7414383676194687394
+      The Last Message Pixel Title_13: -5328509900254640934
+      The Last Message Pixel Title_14: 1479764431306167372
+      The Last Message Pixel Title_15: 1607089182144749415
+      The Last Message Pixel Title_16: -4407601226124750957
+      The Last Message Pixel Title_17: 5703035241710919406
+      The Last Message Pixel Title_18: -4451732520518781045
+      The Last Message Pixel Title_19: -5195408401955404256
+      The Last Message Pixel Title_2: 6168140240800868718
+      The Last Message Pixel Title_20: -2444291835541744068
+      The Last Message Pixel Title_21: 3377194240066563301
+      The Last Message Pixel Title_22: -5493386908775134397
+      The Last Message Pixel Title_23: -2645945263743648573
+      The Last Message Pixel Title_24: 6724302384585346595
+      The Last Message Pixel Title_25: 8875327860674330254
+      The Last Message Pixel Title_26: -5202829541745602954
+      The Last Message Pixel Title_27: -5563312742296109468
+      The Last Message Pixel Title_28: 7134168678669370694
+      The Last Message Pixel Title_29: 778985846414608415
+      The Last Message Pixel Title_3: 7755637522573207022
+      The Last Message Pixel Title_30: 8303189527238514226
+      The Last Message Pixel Title_31: 3337075880669352060
+      The Last Message Pixel Title_32: -6591303591056612622
+      The Last Message Pixel Title_33: -4584778960252246963
+      The Last Message Pixel Title_34: -6888180165513885021
+      The Last Message Pixel Title_35: -6383021153759901394
+      The Last Message Pixel Title_36: -7644573150309128548
+      The Last Message Pixel Title_37: -4666759725919399748
+      The Last Message Pixel Title_4: 6373408450157126309
+      The Last Message Pixel Title_5: 1046720269129143602
+      The Last Message Pixel Title_6: -2529319892140019323
+      The Last Message Pixel Title_7: -9173917331562926460
+      The Last Message Pixel Title_8: 3617002084941355410
+      The Last Message Pixel Title_9: 5028988142343971701
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
